@@ -12,6 +12,8 @@
 ## Prototype Directory
 * https://github.com/DECO3500-7350-No-Name/Healthid
 
+## Design Process
+
 ## Individual Contributions
 * Yuanchao Jiang: 
 
@@ -24,3 +26,5 @@
 * Xinkai Tang: 
 
 * Tianchang Sun: 
+
+## Summary
