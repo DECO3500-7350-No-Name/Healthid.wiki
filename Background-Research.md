@@ -1,5 +1,5 @@
 # Background Research
-* Process of conducting research:
+## Process of conducting research
 Firstly, before the team was formed, each individual looked through several peer-reviewed research papers that were relevant to our initial interests.
 
 Once the team was formed, each member carefully read through the domain research and decided on one common interest. 
