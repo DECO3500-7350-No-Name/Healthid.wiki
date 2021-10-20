@@ -11,7 +11,7 @@ However, before proposing a concept, the team was required to engage with actual
 
 * Jordan's Research: https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Jordan's%20DECO3500%20domain%20research%20and%20poster.docx
 
-## Initial Interviews:
+## Initial Interviews
 Doctor Interviews:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Doctor%20interview%20(Skylar).docx
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Interview%20Doctor.docx
