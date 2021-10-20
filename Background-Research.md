@@ -9,7 +9,17 @@ However, before proposing a concept, the team was required to engage with actual
 ## Domain Research
 * Chosen Domain: https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Domain%20%26%20interviews.docx
 
+* Yuanchao's Research:
+
 * Jordan's Research: https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Jordan's%20DECO3500%20domain%20research%20and%20poster.docx
+
+* Raymond's Research: 
+
+* Xiaodan's Research: 
+
+* Xinkai's Research: 
+
+* Tianchang's Research: 
 
 ## Initial Interviews
 Doctor Interviews:
