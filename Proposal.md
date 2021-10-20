@@ -96,3 +96,8 @@ Tianchang Sun - My strength is writing reports and generating various ideas for 
 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3333165.3333175
 
 [6] Sadaf Khurram and Khurram Sardar. 2020. Patient-Centric Mobile App Solution. In Proceedings of the Australasian Computer Science Week Multiconference (ACSW '20). Association for Computing Machinery, New York, NY, USA, Article 42, 1–4. DOI: https://doi.org/10.1145/3373017.3373063
+
+## Research paper abstract
+ArabWIC 2019: Proceedings of the ArabWIC 6th Annual International Conference Research TrackMarch 2019 Article No.: 10 Pages 1–6 https://doi-org.ezproxy.library.uq.edu.au/10.1145/3333165.3333175
+
+Abstract: In Morocco, most Hospital Information System projects undertaken by the Moroccan health sector are technical-oriented and executed as independent projects, with a focus on the management of administrative and financial activities above patient needs and the importance of business process improvement. This paper aims to fill this gap by proposing a global architecture for a Moroccan 'Patient-centered Health Information System' and a method to deploy it. This proposal is based on national and international eHealth experiences and provides a clear and comprehensive view of what a Moroccan Health Information System should look like. This paper focuses on describing the main requirements that should be implemented to enhance the quality of Moroccan patient care.
