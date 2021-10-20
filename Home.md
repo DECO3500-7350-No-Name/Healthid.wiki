@@ -12,6 +12,8 @@
 ## Prototype Directory
 * https://github.com/DECO3500-7350-No-Name/Healthid
 
+## Summary
+
 ## Design Process
 
 ## Individual Contributions
@@ -27,4 +29,4 @@
 
 * Tianchang Sun: 
 
-## Summary
+## Reference
