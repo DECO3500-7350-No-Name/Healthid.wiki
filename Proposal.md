@@ -1,4 +1,4 @@
-# 1. Proposal
+# Proposal
 
 ## Introduction
 With the development of science and technology, the future content of the development of medical treatment in human life will need to get more attention, mainly to provide better medical services to improve the quality of human life. Therefore, in telemedicine, how to use the existing technology to intervene in advance the user's health problems or in the later stage through some technical means to help patients treat and record personal treatment status will be a problem worth thinking about in the future. At present, the team wants to do later intervention measures for the user's information. Help patients record each examination information, and authorize the transmission of past cases to rehabilitation doctors through scientific and technological means. In order to help the communication between patients and doctors. Quickly synchronize the information in a short period of time. So as to provide patients with good welfare health and other medical services.
