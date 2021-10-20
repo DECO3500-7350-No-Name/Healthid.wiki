@@ -12,7 +12,7 @@ Through research and interviews, our team found that medical institutions did no
 
 Based on the results of our team’s interviews and research, our team believes that we can design an application for patients to store patient medical and health records. Users can choose to share their medical records and health data with their doctors, so that doctors can better treat patients by obtaining complete records of patients. The basic principle of the application is that users hold their own health data through mobile phone storage, and users can view their own health data anytime and anywhere. When the user goes to the doctor, she can choose to share her medical history with the doctor, and the doctor will obtain the patient's health data. After the doctor's diagnosis is completed, the doctor can input the diagnosis result and treatment plan into the application so that the patient can view or share the data with other doctors in time. 
 
-
+![Fundamental Interactions](https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/proposal.png)
 Figure 1: Fundamental
 
 In the design of the application, we will consider how to align our conceptual model with the user's mental model. The paper mentions that the patient’s cognition is taken as the main consideration, through visualized visual symbols, pictures and videos to help patients understand the concept of health and the state of health [4]. The application of our group will express the health status of patients through visual symbols in different colors. Red usually represents danger and green represents health. In addition, after the doctor enters the diagnosis information, the application will provide pictures or videos to help users understand complex disease concepts.
@@ -81,3 +81,17 @@ Yu Bai - My strength is writing reports and providing good design ideas. In the 
 Xinkai Tang - I have the following strength: 1. For product solutions, I can quickly focus on the user's pain points and help the team find the design direction efficiently. 2. Due to a long period of work experience, I can quickly criticize and make decisions based on different opinions. 3. At the same time, I am also good at design. I can quickly complete the work with proficient UI/UX technology in the progress of the project. 4. I can have better progress control for the project and clearly understand what work and iterations need to be done in each stage. My weakness is code content. Because there is no better code foundation, I can not undertake more code work. My goal has two stages: 1. I can complete the division of labor in a timely manner in the project and help the team members to complete the task. 2. I hope to truly provide a product that can help users improve their quality of life.
 
 Tianchang Sun - My strength is writing reports and generating various ideas for the design. As for creating the prototype, I am good at UI/UX design, I have learned some UI/UX skills in the previous courses, I could use UI/UX technologies that I learned before into the team project. My weakness is coding, I only learned about basic python knowledge, so I prefer to be responsible for the design part of the team project. I hope this project could help me improve my weakness. My goal is to improve my weakness and apply my UI/UX knowledge into our teamwork for achieving our team goal.
+
+## References
+[1] Courtney Crooks, Rachel Feinberg, Talia Ayala-Feliciangeli, Kunal Dhodapkar, Sonam Singh, and Rosa Arriaga. 2020. Design and Evaluation of Mobile Mental Health Resources for First Responders. In Proceedings of the 14th EAI International Conference on Pervasive Computing Technologies for Healthcare (PervasiveHealth '20). Association for Computing Machinery, New York, NY, USA, 396–399. DOI: https://doiorg.ezproxy.library.uq.edu.au/10.1145/3421937.3421968
+
+[2] Sadaf Khurram and Khurram Sardar. 2020. Patient-Centric Mobile App Solution. In Proceedings of the Australasian Computer Science Week Multiconference (ACSW '20). Association for Computing Machinery, New York, NY, USA, Article 42, 1–4. DOI: https://doi.org/10.1145/3373017.3373063
+
+[3] Jan Derboven, Roos Voorend, Gennaro Tartarisco, Flavia Marino, Giovanni Pioggia, Sebastiano Nucera, and Katleen Van der Gucht. 2018. Mhealth and psycho-physical well-being. In Proceedings of the 10th Nordic Conference on Human-Computer Interaction (NordiCHI '18). Association for Computing Machinery, New York, NY, USA, 952–955. DOI: https://doi.org/10.1145/3240167.3240261
+
+[4] Yair G. Rajwan and George R. Kim. 2010. Medical information visualization conceptual model for patient-physician health communication. In Proceedings of the 1st ACM International Health Informatics Symposium (IHI '10). Association for Computing Machinery, New York, NY, USA, 512–516. DOI: https://doi-org.ezproxy.library.uq.edu.au/10.1145/1882992.1883074
+
+[5] ArabWIC 2019: Proceedings of the ArabWIC 6th Annual International Conference Research TrackMarch 2019 Article No.: 10 Pages 1–6 
+https://doi-org.ezproxy.library.uq.edu.au/10.1145/3333165.3333175
+
+[6] Sadaf Khurram and Khurram Sardar. 2020. Patient-Centric Mobile App Solution. In Proceedings of the Australasian Computer Science Week Multiconference (ACSW '20). Association for Computing Machinery, New York, NY, USA, Article 42, 1–4. DOI: https://doi.org/10.1145/3373017.3373063
