@@ -14,8 +14,13 @@
 
 ## Individual Contributions
 * Yuanchao Jiang: 
+
 * Jordan Lean: Conducted initial interviews to determine target audience, verify domain and problem space. Worked on the proof-of-concept prototype coding through html, javascript and css.
+
 * Raymond Chan: 
+
 * Xiaodan Liu: 
+
 * Xinkai Tang: 
+
 * Tianchang Sun: 
