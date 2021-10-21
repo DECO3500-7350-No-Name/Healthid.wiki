@@ -1,5 +1,5 @@
 # User Testing
- 4 forms of User Testings have been conducted in the prototyping process to validate our design concept:
+ 4 forms of testings have been conducted in the prototyping process to validate our design concept:
 ## Process of user testing
 ### **SUS：**
 ![](https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/图片%201.png)
