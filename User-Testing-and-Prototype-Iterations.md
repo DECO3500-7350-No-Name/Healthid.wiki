@@ -1,6 +1,16 @@
 # User Testing
  4 forms of User Testings have been conducted in the prototyping process to validate our design concept:
 ## Process of user testing
+### **SUS：**
+![](https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/图片%201.png)
+* SUS Score: 61 
+* Acceptable: Marginal 
+* Adjective: OK 
+* Grade: D
+
+Finding:
+* From the SUS results, the final score is 61, it means our tested prototype is just acceptable. However, the final score is lower than the average score 68, it implies that the contents in tested prototype are inconsistency and the prototype is not easy to use. Therefore, our team need to select more user testing methods to find out what specific reasons result in this SUS results.
+
 ### **Interview :**
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/interview%20ans.pdf
 
@@ -19,18 +29,7 @@ Finding:
 3. The function of transferring data is not conspicuous.
 4. Most participants thought the map would help them find a suitable hospital rather than a doctor.
 
-### **SUS：**
-![](https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/图片%201.png)
-* SUS Score: 61 
-* Acceptable: Marginal 
-* Adjective: OK 
-* Grade: D
 
-Finding:
-From the SUS results, our team found that the tested 
-1.Main Problem: Not easy to use & Inconsistency
-2.Reason: Repetition and confusion of navigation
-3.Solution: Replan and adjust the homepage navigation
 
 ### **Cognitive Walkthrough：**
 We used the cognitive walkthrough method to test the online consultation feature mainly implemented in the coding prototype. There were five participants in this test. We mainly found several problems in navigation, search bar and classification. We have proposed the following solutions: 1. Improve navigation consistency; 2. Add a back button to the doctor information page; 3. Add a switch button between the chat list and the search result list; 4. Conduct a survey to redefine the category name; 5. Adjust the position of the search bar.
