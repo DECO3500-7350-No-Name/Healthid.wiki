@@ -45,7 +45,7 @@ We started to make a Proof-of-concept Prototype using the modified low-fidelity 
 
 * Xinkai Tang: At the beginning of the project, complete the background research of the project, conduct user scheme Identify the design opportunities. Find the relevant supporting documents. Complete multiple prototypes of the product (low/high), and test the interview, Observation, SUS and cognitive walkthrough. Determine the completeness and necessity of the function. Form the user test documents. Designed the Poster.
 
-* Tianchang Sun: 
+* Tianchang Sun: At the stage of background research, I did some initial interviews, then I did literature review and existing product research in this stage for finding design opportunities. Participate in designing and iterating the low/high fidelity prototypes. Conducted user testings which are SUS, observation, interview and cognitive walkthrough.
 
 ## Reference
 
