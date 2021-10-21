@@ -1,7 +1,7 @@
 # User Testing
  3 forms of User Testings have been conducted in the prototyping process to validate our design concept:
 ## Process of user testing
-Interview :
+**Interview :**
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/interview%20ans.pdf
 
 Finding:
@@ -10,7 +10,7 @@ Finding:
 3. Searching for doctors in map can be confusing. Does not conform to the user first search hospital habit.
 4. The function of the chat is not prominent, which makes it impossible for users to contact doctors conveniently.
 
-Observation ：
+**Observation ：**
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Observation%20Results.pdf
 
 Finding:
