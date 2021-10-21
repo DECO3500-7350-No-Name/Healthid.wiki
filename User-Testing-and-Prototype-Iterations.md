@@ -32,7 +32,7 @@ Low-fidelity Prototype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/health.xd
 
 Mid-fidelity Protoype:
-https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Mid-fidelity%20prototype.xd
+* https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Mid-fidelity%20prototype.xd
 
 High-fidelity Prototype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID.xd
