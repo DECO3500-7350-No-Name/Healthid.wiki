@@ -41,7 +41,7 @@ We started to make a Proof-of-concept Prototype using the modified low-fidelity 
 
 * Raymond Chan: 
 
-* Xiaodan Liu: Conducted background research through literature review and existing product research. Conducted user research through interviews. Participated in the making and iteration of XD prototypes. Participate in prototype testing and evaluation. Designed the brochure.
+* Xiaodan Liu: Conducted background research through literature review and existing product research. Conducted user research through interviews. Participated in the making and iteration of prototypes. Participate in prototype testing and evaluation including SUS, observation, interview and cognitive walkthrough. Designed the brochure.
 
 * Xinkai Tang: At the beginning of the project, complete the background research of the project, conduct user scheme Identify the design opportunities. Find the relevant supporting documents. Complete multiple prototypes of the product (low/high), and test the interview, Observation and sus. Determine the completeness and necessity of the function. Form the user test documents.
 
