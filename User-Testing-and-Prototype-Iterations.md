@@ -28,11 +28,11 @@ According to our test results, we modified the prototype. First, the homepage pa
 2. For the form of offline appointment, we will focus more on online consultation and dialogue. Provide more convenience for users and reduce the trouble of users going to the hospital because of very simple conditions. So as to quickly provide doctors' help when they need doctors.
 3. In addition to the user's health data content and medication time, we will delete the medication health tips, pay more attention to online doctor consultation, and highlight the necessary functions.
 
-Low-fidelity Prototype:
+Low-fidelity XD Prototype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/health.xd
 
-Mid-fidelity Protoype:
+Mid-fidelity XD Protoype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Mid-fidelity%20prototype.xd
 
-High-fidelity Prototype:
+High-fidelity XD Prototype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID.xd
