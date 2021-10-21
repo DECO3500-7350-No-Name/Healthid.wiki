@@ -36,7 +36,7 @@ From the SUS results, our team found that the tested
 We used the cognitive walkthrough method to test the online consultation feature mainly implemented in the coding prototype. There were five participants in this test. We mainly found several problems in navigation, search bar and classification. We have proposed the following solutions: 1. Improve navigation consistency; 2. Add a back button to the doctor information page; 3. Add a switch button between the chat list and the search result list; 4. Conduct a survey to redefine the category name; 5. Adjust the position of the search bar.
 
 * Testing Plan: https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Testing%20Plan%EF%BC%88Cognitive%20Walkthrough%EF%BC%89.pdf
-* Testing Report:https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Testing%20Report%EF%BC%88Cognitive%20Walkthrough%EF%BC%89.pdf
+* Testing Report: https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Testing%20Report%EF%BC%88Cognitive%20Walkthrough%EF%BC%89.pdf
 
 # Prototype Iteration
 ## Process of Iteration
