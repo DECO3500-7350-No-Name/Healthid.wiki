@@ -20,7 +20,14 @@ Finding:
 4. Most participants thought the map would help them find a suitable hospital rather than a doctor.
 
 ### **SUS：**
+![](https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/图片%201.png)
+* SUS Score: 61 
+* Acceptable: Marginal 
+* Adjective: OK 
+* Grade: D
 
+Finding:
+From the SUS results, our team found that the tested 
 # Prototype Iteration
 
 ## Process of Iteration
@@ -28,11 +35,11 @@ According to our test results, we modified the prototype. First, the homepage pa
 2. For the form of offline appointment, we will focus more on online consultation and dialogue. Provide more convenience for users and reduce the trouble of users going to the hospital because of very simple conditions. So as to quickly provide doctors' help when they need doctors.
 3. In addition to the user's health data content and medication time, we will delete the medication health tips, pay more attention to online doctor consultation, and highlight the necessary functions.
 
-Low-fidelity XD Prototype:
+Low-fidelity Prototype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/health.xd
 
-Mid-fidelity XD Protoype:
+Mid-fidelity Protoype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Mid-fidelity%20prototype.xd
 
-High-fidelity XD Prototype:
+High-fidelity Prototype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID.xd
