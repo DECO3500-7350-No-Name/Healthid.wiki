@@ -48,13 +48,23 @@ We started to make a Proof-of-concept Prototype using the modified low-fidelity 
 * Tianchang Sun: 
 
 ## Reference
+
 Doctor Image：
+
 Freepik. (2021, April 29). Pleased young female doctor wearing medical robe and stethoscope around neck standing with closed posture Free Photo. https://www.freepik.com/free-photo/pleased-young-female-doctor-wearing-medical-robe-stethoscope-around-neck-standing-with-closed-posture_13835400.htm#page=3&query=doctor&position=46
+
 User Image：
+
 Freepik. (2021b, September 13). Holidays and celebration. cute glamour girl celebrating her birthday, holding plate with cake and smiling cheerful, celebrating, standing over blue background. Free Photo. https://www.freepik.com/free-photo/holidays-celebration-cute-glamour-girl-celebrating-her-birthday-holding-plate-with-cake-smiling-cheerful-celebrating-standing-blue-background_18343644.htm#&position=7
+
 Filter：
+
 HTML Form Elements. (2021). W3schools. https://www.w3schools.com/html/html_form_elements.asp
+
 ChatBot：
+
 Invention Tricks. (2020, October 2). How Create ChatBot for Website using jQuery. YouTube. https://www.youtube.com/watch?v=uJZCm-fzUug
-mapbox: 
+
+Mapbox: 
+
 Maps, geocoding, and navigation APIs & SDKs | Mapbox. (2021). Mapbox. https://www.mapbox.com/
