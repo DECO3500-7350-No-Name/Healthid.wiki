@@ -13,8 +13,5 @@ https://github.com/DECO3500-7350-No-Name/Healthid
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID%20Brochure.pdf
 
 ## XD Prototype
-Initial Prototype:
-* https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/health.xd
 
-Final Prototype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID.xd
