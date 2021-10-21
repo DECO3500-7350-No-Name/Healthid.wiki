@@ -43,7 +43,7 @@ We started to make a Proof-of-concept Prototype using the modified low-fidelity 
 
 * Xiaodan Liu: 
 
-* Xinkai Tang: 
+* Xinkai Tang: At the beginning of the project, complete the background research of the project, conduct user scheme Identify the design opportunities. Find the relevant supporting documents. Complete multiple prototypes of the product (low/high), and test the interview, Observation and sus. Determine the completeness and necessity of the function. Form the user test documents.
 
 * Tianchang Sun: 
 
