@@ -35,7 +35,7 @@ Next, our team tested this prototype. Through interviews, observations and other
 We started to make a Proof-of-concept Prototype using the modified low-fidelity as a template. We encountered some limitations when making this prototype. For example, we don't have time to implement all the functions, so we decided to pass the second round of testing to determine our key function. Through testing, we decided to use online consultation as the main function, and we will ensure that users can fully experience this online consultation function.
 ![](https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/c481e107e0c1517ee7a98966f4295f378a850c86/Screen%20Shot%202021-10-21%20at%203.05.01%20pm.png)
 ## Individual Contributions
-* Yuanchao Jiang: 
+* Yuanchao Jiang: A background investigation was conducted for the project and some documents were found to support the design concept. Participated in the production of the proof-of-concept prototype, which realized the function of online consultation.
 
 * Jordan Lean: Conducted initial interviews to determine target audience, verify domain and problem space. Worked on the proof-of-concept prototype coding through html, javascript and css.
 
@@ -48,4 +48,13 @@ We started to make a Proof-of-concept Prototype using the modified low-fidelity 
 * Tianchang Sun: 
 
 ## Reference
-mapbox: https://www.mapbox.com/
+Doctor Image：
+Freepik. (2021, April 29). Pleased young female doctor wearing medical robe and stethoscope around neck standing with closed posture Free Photo. https://www.freepik.com/free-photo/pleased-young-female-doctor-wearing-medical-robe-stethoscope-around-neck-standing-with-closed-posture_13835400.htm#page=3&query=doctor&position=46
+User Image：
+Freepik. (2021b, September 13). Holidays and celebration. cute glamour girl celebrating her birthday, holding plate with cake and smiling cheerful, celebrating, standing over blue background. Free Photo. https://www.freepik.com/free-photo/holidays-celebration-cute-glamour-girl-celebrating-her-birthday-holding-plate-with-cake-smiling-cheerful-celebrating-standing-blue-background_18343644.htm#&position=7
+Filter：
+HTML Form Elements. (2021). W3schools. https://www.w3schools.com/html/html_form_elements.asp
+ChatBot：
+Invention Tricks. (2020, October 2). How Create ChatBot for Website using jQuery. YouTube. https://www.youtube.com/watch?v=uJZCm-fzUug
+mapbox: 
+Maps, geocoding, and navigation APIs & SDKs | Mapbox. (2021). Mapbox. https://www.mapbox.com/
