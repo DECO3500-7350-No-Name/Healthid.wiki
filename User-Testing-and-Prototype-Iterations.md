@@ -28,9 +28,9 @@ Finding:
 
 Finding:
 From the SUS results, our team found that the tested 
-Main Problem: Not easy to use & Inconsistency
-Reason: Repetition and confusion of navigation
-Solution: Replan and adjust the homepage navigation
+1.Main Problem: Not easy to use & Inconsistency
+2.Reason: Repetition and confusion of navigation
+3.Solution: Replan and adjust the homepage navigation
 # Prototype Iteration
 
 ## Process of Iteration
