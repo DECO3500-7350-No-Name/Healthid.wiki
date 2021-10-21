@@ -14,6 +14,17 @@
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID.xd
 
 ## Summary
+Background:
+It is a new research direction that how to help patients with treatment and records individual treatment status through some technical means. Because for patients with chronic diseases, they face long-term treatment situation. However, it is diﬃcult for some patients to be treated by the same doctor in the same hospital during the entire treatment process. Therefore, our team wanted to make late interventions with users' information while protecting their information security. To help communicate between the patient and the doctor. Quickly synchronize information in a short time.
+
+Problem Space:
+Improving communication between doctors and patients through improving diagnosis accuracy.
+
+Target User:
+People in need of urgent medical attention People with chronic diseases.
+
+Design Concept:
+Health ID is a patient-oriented application that allows patients to store their own medical records online, and this app supports patients to share their medical records between diﬀerent hospitals with information privacy protection.
 
 ## Design Process
 
