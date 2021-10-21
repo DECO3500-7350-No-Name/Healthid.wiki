@@ -43,3 +43,6 @@ Mid-fidelity Protoype:
 
 High-fidelity Prototype:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID.xd
+
+Proof-of-concept Prototype:
+* https://github.com/DECO3500-7350-No-Name/Healthid
