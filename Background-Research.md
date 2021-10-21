@@ -30,6 +30,6 @@ Patient Interviews:
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Patient%20interview%EF%BC%88Xiaodan%EF%BC%89.docx
 
 ## Online Survey
-Online Survey:https:
-* //github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/survey%20results.pdf
+Online Survey:
+* https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/survey%20results.pdf
 
