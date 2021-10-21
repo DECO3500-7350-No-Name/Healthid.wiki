@@ -8,6 +8,7 @@ Finding:
 2. The bottom navigation bar is not more clearly differentiated.So a lot of things can be very confusing. Need to focus on features.
 3. Searching for doctors in map can be confusing. Does not conform to the user first search hospital habit.
 4. The function of the chat is not prominent, which makes it impossible for users to contact doctors conveniently.
+
 Observation ：
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Observation%20Results.pdf
 Finding:
