@@ -19,7 +19,7 @@ However, before proposing a concept, the team was required to engage with actual
 
 * Xinkai's Research: 
 
-* Tianchang's Research: 
+* Tianchang's Research: https://github.com/DECO3500-7350-No-Name/Healthid/blob/main/Domain%20research%20final.pdf
 
 ## Initial Interviews
 Doctor Interviews:
