@@ -3,6 +3,9 @@ The HealthId proof-of-concept prototype tries to simulate and incorporate all th
 
 https://github.com/DECO3500-7350-No-Name/Healthid 
 
+## XD Prototype
+* https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID.xd
+
 ## Poster
 ![HealthId Poster](https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Poster%20(new).png)
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/poster(2).pdf
@@ -12,6 +15,3 @@ https://github.com/DECO3500-7350-No-Name/Healthid
 ![HealthId Brochure 2](https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Brochure%202.png)
 * https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID%20Brochure.pdf
 
-## XD Prototype
-
-* https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Health%20ID.xd
