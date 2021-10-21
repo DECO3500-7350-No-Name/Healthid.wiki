@@ -15,7 +15,7 @@ However, before proposing a concept, the team was required to engage with actual
 
 * Raymond's Research: 
 
-* Xiaodan's Research: 
+* Xiaodan's Research: https://github.com/DECO3500-7350-No-Name/3500-No-Name/blob/main/Domain%20research.pdf
 
 * Xinkai's Research: 
 
