@@ -39,7 +39,8 @@ We started to make a Proof-of-concept Prototype using the modified low-fidelity 
 
 * Jordan Lean: Conducted initial interviews to determine target audience, verify domain and problem space. Worked on the proof-of-concept prototype coding through html, javascript and css.
 
-* Raymond Chan: 
+* Raymond Chan: Built the initial framework of the proof-of-concept prototype and base features. Conducted user evaluations on user acceptance of features as well as improvement areas.
+Continued development of prototypes across the entire timeline of the project and adding of features where required according to feedback.
 
 * Xiaodan Liu: Conducted background research through literature review and existing product research. Conducted user research through interviews. Participated in the making and iteration of prototypes. Participate in prototype testing and evaluation including SUS, observation, interview and cognitive walkthrough. Designed the brochure.
 
